@@ -1,0 +1,39 @@
+{
+  "manifestVersion": 2,
+  "id": "sectigo",
+  "name": "Sectigo",
+  "version": "1.0.0",
+  "author": "Innovayse",
+  "description": "TLS certificates from Sectigo through its reseller API: the product and price list of the reseller account, order with a CSR and domain validation by e-mail, HTTP file or DNS CNAME, validation steps, download of the certificate and its chain, reissue, renew, cancel and revoke. Private keys are never sent or stored.",
+  "type": "Provisioning",
+  "category": "Security / Certificates",
+  "color": "#005c4d",
+  "tags": ["ssl", "tls", "certificate", "security", "sectigo"],
+  "icon": "assets/icon.png",
+  "entryPoint": "Innovayse.Hostpanel.Plugins.Sectigo.Application.SectigoProvisioningProvider",
+  "sdkVersion": "1.0",
+  "sdkPackageVersion": "3.19.0",
+  "license": "Proprietary",
+  "minHostVersion": "0.12.0",
+  "permissions": [],
+  "documentationUrl": "https://github.com/innovayse/hostpanel-sectigo#readme",
+  "supportUrl": "https://github.com/innovayse/hostpanel-sectigo/issues",
+  "showInIntegrations": true,
+  "integrationsCategory": "Provisioning",
+  "capabilities": [
+    "certificate",
+    "certificateRevoke"
+  ],
+  "serverModules": [
+    "sectigo"
+  ],
+  "settings": [
+    {
+      "key": "testOrders",
+      "label": "Test orders",
+      "type": "boolean",
+      "required": false,
+      "description": "Places every order as a Sectigo test order (test=Y): it is validated like a real one but not billed and its certificate is not trusted. Leave off in production."
+    }
+  ]
+}
