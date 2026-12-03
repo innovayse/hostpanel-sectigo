@@ -1,7 +1,6 @@
 using Hostpanel.Sdk.Plugins.Certificates;
 using Hostpanel.Sdk.Plugins.Enums;
 using Hostpanel.Sdk.Plugins.Provisioning;
-using Hostpanel.Sdk.Plugins.Store;
 using Innovayse.Hostpanel.Plugins.Sectigo.Application;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.Time.Testing;
