@@ -1,0 +1,2 @@
+# gitleaks false positives, reviewed: test fixtures with synthetic or documented sample values, PEM marker strings, format samples and character alphabets. No live credential.
+df84a2880244a869ede7f7e22221f86bcf6fd8c8:tests/Innovayse.Hostpanel.Plugins.Sectigo.Tests/Support/TestCertificates.cs:private-key:15
